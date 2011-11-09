@@ -1,1 +1,1 @@
-Welcome to the daumopeneditor wiki!
+Welcome to the DaumEditor wiki!
