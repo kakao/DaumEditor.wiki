@@ -52,6 +52,8 @@ DaumEditor$ ant
     * `http://<yourhostname>/DaumEditor/build/dist/editor.html`
     * this page will be loaded with concated, minified JS and CSS
 
+1. Get the artifacts
+    * check out `<your_working_copy>/build/dist` directory
 
 # FAQ
 
