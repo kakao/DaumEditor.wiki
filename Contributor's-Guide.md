@@ -1,48 +1,39 @@
-# How to set up developement environment
+## How to set up developement environment
 
-## Pre-requisite
+1. Pre-requisite
+    * Git Client
+    * Any kind of web server on your laptop (e.g. httpd)
 
-* Git Client
-* Any kind of web server on your laptop (e.g. apache httpd)
+1. Checkout Sources
+```bash
+$ git clone git://github.com/daumeditor/DaumEditor.git
+or 
+$ git clone git://github.com/<your_forked_repository>/DaumEditor.git
+```
 
-## Checkout Sources
+1. Map the working copy directory on your server
+```apache
+# `httpd.conf`
+Alias /DaumEditor <your_working_directory>
+```
 
-`$ git clone git://github.com/daumeditor/DaumEditor.git`
-
-또는 
-
-`$ git clone git://github.com/your_forked_repository/DaumEditor.git`
-
-
-## Map the project directory on your server
-
-e.g. `httpd.conf`
-`Alias /DaumEditor <your_working_directory>`
-
-## Test
-
-웹브라우저에서 아래의 페이지를 열어 확인합니다.
-
-### Test Case
-
-e.g. `http://<yourhostname>/DaumEditor/test/testrunner.html`
-
-### Sample
-
-e.g. `http://<yourhostname>/DaumEditor/daumeditor/editor.html`
+1. Open the following pages on your web browser.
+    * Test Case : `http://<yourhostname>/DaumEditor/test/testrunner.html`
+    * Sample : `http://<yourhostname>/DaumEditor/daumeditor/editor.html`
 
 
-# Build & Packaging
 
-## Pre-requisite
+## Build & Packaging
+
+1. Pre-requisite
 
 * [Apache Ant](http://ant.apache.org/)
 
-## Build
+1. Build
 
 `DaumEditor$ ant`
 
-## Test
+1. Test
 
 웹브라우저에서 아래의 페이지를 열어 확인합니다.
 
