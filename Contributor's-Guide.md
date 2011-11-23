@@ -55,6 +55,11 @@ DaumEditor$ ant
 1. Get the artifacts
     * check out `<your_working_copy>/build/dist` directory
 
+1. and more...
+```bash
+DaumEditor$ ant -projecthelp
+```
+
 # FAQ
 
 * Should I install web server on my desktop?
