@@ -38,7 +38,8 @@ and restart your server for applying changes if required.
 ## Build & Packaging
 
 1. Pre-requisite
-    * [Java](www.java.com/getjava/) -- Packaging DaumEditor is based on Ant, YUICompressor and Rhino. so you should install JRE to build and packaging.
+    * [Java](www.java.com/getjava/)
+        * Packaging DaumEditor is based on Ant, YUICompressor and Rhino. so you should install JRE to build and packaging.
     * [Apache Ant](http://ant.apache.org/)
 
 1. Build
