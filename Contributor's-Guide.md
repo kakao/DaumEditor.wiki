@@ -13,7 +13,8 @@ remote: Compressing objects: 100% (849/849), done.
 remote: Total 1349 (delta 474), reused 1348 (delta 473)
 Receiving objects: 100% (1349/1349), 11.15 MiB | 237 KiB/s, done.
 Resolving deltas: 100% (474/474), done.
-$ ls -l DaumEditor
+$ cd DaumEditor
+$ ls -l
 total 56
 -rw-r--r--  1 you  staff    482 11 23 13:54 DaumEditor.iml
 ...
