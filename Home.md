@@ -11,5 +11,5 @@ What's Here:
 * [Quick Start](Quick Start)
 * [Contributor's Guide](Development)
 * Demo
-** http://uie.daum.net/openeditor/sample/7.1.11/editor.html
+    * http://uie.daum.net/openeditor/sample/7.1.11/editor.html
 * [FAQ](FAQ)
