@@ -64,4 +64,4 @@ DaumEditor$ ant -projecthelp
 
 * Should I install web server on my desktop?
 * What IDE is preferred?
-    * IntelliJ IDE is the best, eclipse is the second.
+    * [[IntelliJ IDE|http://www.jetbrains.com/idea/]] is the best, eclipse is the second.
