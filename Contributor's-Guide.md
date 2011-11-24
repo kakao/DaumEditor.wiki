@@ -66,3 +66,9 @@ DaumEditor$ ant -projecthelp
 * Should I install web server on my desktop?
 * What IDE is preferred?
     * [[IntelliJ IDE|http://www.jetbrains.com/idea/]] is the best, eclipse is the second.
+* Maintainers :)
+    * Jinwoo Choi ([[maarteti|http://github.com/maarteti]]), Daum Corp.
+    * Seong-Rak Choi ([[ragiragi|http://github.com/ragiragi]]), Daum Corp.
+    * Seong-Ah Kong ([[simonz|http://github.com/simonz]]), Daum Corp.
+    * Seong-jun Kim ([[azki|http://github.com/azki]]), Daum Corp.
+    * Dong-il Kim ([[eastkiki|http://github.com/eastkiki]]), Daum Corp.
