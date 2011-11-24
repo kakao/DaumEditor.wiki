@@ -69,6 +69,6 @@ DaumEditor$ ant -projecthelp
 * Maintainers :)
     * Jinwoo Choi ([[maarteti|http://github.com/maarteti]]), Daum Corp.
     * Seong-Rak Choi ([[ragiragi|http://github.com/ragiragi]]), Daum Corp.
-    * Seong-Ah Kong ([[simonz|http://github.com/simonz]]), Daum Corp.
+    * Seong-A Kong ([[simonz|http://github.com/simonz]]), Daum Corp.
     * Seong-jun Kim ([[azki|http://github.com/azki]]), Daum Corp.
     * Dong-il Kim ([[eastkiki|http://github.com/eastkiki]]), Daum Corp.
