@@ -1,1 +1,22 @@
 _TODO DaumEditor 를 서비스에 설치하는 방법 설명_
+
+
+1. DOWNLOAD
+
+
+1. COPY & PASTE DEFAULT MARKUP
+
+
+1. ADD STYLESHEET
+
+
+1. ADD JAVASCRIPT
+
+
+1. INIT EDITOR
+
+
+1. READ CONTENTS
+
+
+1. SET CONTENTS
