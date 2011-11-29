@@ -76,6 +76,6 @@ DaumEditor$ ant -projecthelp
     * hopeserver(leh437) -- creator of the DaumEditor. DaumEditor의 어머니 :D
     * rockmkd
     * iamdanielkim
-    * xellos
+    * [[janynose|https://github.com/janynose]]
     * joshua
     * karis612
