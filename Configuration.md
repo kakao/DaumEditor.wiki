@@ -2,13 +2,14 @@
 
 ## Configuration Object
 
-The configuration object is just plain old javascript object to customize DaumEditor. You can set the values on your own, and then pass it to the editor constructor.
+The configuration object is just plain old javascript object to customize your editor instance. You can set the values on your own before initializing a editor, and then pass it to the editor constructor.
 
 * Usage
 ```javascript
 var config = {
-   // set the values in javascript object literal notation
+   // set the values in javascript object literal
 };
+
 EditorJSLoader.ready(function(Editor) {
     var editor = new Editor(config);
 });
