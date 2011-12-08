@@ -21,10 +21,11 @@ _TODO introduce `EditorConfigBuilder`_
 
 ## Details
 
-### Setting the Attachbox's Visibility
-* Key : `config.sidebar.attachbox.show`
-* Type : `boolean`
-* Defaults : `false`
+### Sidebar
+* Key: `config.sidebar.attachbox.show`
+* Description: Setting the Attachbox's Visibility
+* Type: `boolean`
+* Defaults: `false`
 * Example
 ```javascript
 {
