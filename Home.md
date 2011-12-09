@@ -10,7 +10,7 @@ What's Here:
 
 * [[Download]]
 * [[Quick Start]]
-* [[Configuration]]
+* [Configuration](http://uie.daum.net/openeditor/api/draft/index.html)
 * [[Contributor's Guide]]
 * [[Demo|http://uie.daum.net/openeditor/sample/7.1.11/editor.html]]
 * [[FAQ]]
