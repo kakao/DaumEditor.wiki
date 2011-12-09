@@ -61,6 +61,15 @@ DaumEditor$ ant
 DaumEditor$ ant -projecthelp
 ```
 
+### Build Documents
+
+[DaumEditor Documentation](http://uie.daum.net/openeditor/api/draft/index.html) is based on `doctool.js` (from [node](https://github.com/joyent/node/tree/master/tools/doctool)). So you should install node.js to build documents.
+
+```bash
+DaumEditor$ ant doc
+```
+
+
 # FAQ
 
 * Should I install web server on my desktop?
