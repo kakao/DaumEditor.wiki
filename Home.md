@@ -11,6 +11,7 @@ What's Here:
 * [[Download]]
 * [[Quick Start]]
 * [Configuration](http://uie.daum.net/openeditor/api/draft/index.html)
+* [Release Notes](http://uie.daum.net/openeditor/api/draft/changelog.html)
 * [[Contributor's Guide]]
 * [[Demo|http://uie.daum.net/openeditor/sample/7.1.11/editor.html]]
 * [[FAQ]]
