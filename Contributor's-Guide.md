@@ -79,7 +79,7 @@ DaumEditor$ ant doc
     * Jinwoo Choi ([[maarteti|http://github.com/maarteti]]), Daum Corp.
     * Seong-Rak Choi ([[ragiragi|http://github.com/ragiragi]]), Daum Corp.
     * Seong-A Kong ([[simonz|http://github.com/simonz]]), Daum Corp.
-    * Seong-jun Kim ([[azki|http://github.com/azki]]), Daum Corp.
+    * Sung-jun Kim ([[azki|http://github.com/azki]]), Daum Corp.
     * Dong-il Kim ([[eastkiki|http://github.com/eastkiki]]), Daum Corp.
 * Former Contributors
     * hopeserver(leh437) -- creator of the DaumEditor. DaumEditor의 어머니 :D
