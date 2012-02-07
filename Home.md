@@ -15,3 +15,4 @@ What's Here:
 * [[Contributor's Guide]]
 * [[Demo|http://uie.daum.net/openeditor/sample/7.2.0/editor.html]]
 * [[FAQ]]
+* [[User's Tip]]
