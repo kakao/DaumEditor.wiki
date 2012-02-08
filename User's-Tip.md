@@ -8,7 +8,7 @@ jQuery로 개발을 하던중에 PIMS 부분에서 에디터를 붙여보고 싶
 해결법은 아주 쉬웠다.
 javascript 로딩순서를 daumeditor 먼저 로딩해주면 되는 것. T_T;
 
-`
+
     <!-- jQuery 보다 먼저 loading. -->
     <link rel="stylesheet" href="lib/daumeditor/css/editor.css" type="text/css" charset="utf-8"/>
     <script type="text/javascript" charset="utf-8" src="lib/daumeditor/js/editor_loader.js"></script>
@@ -18,4 +18,3 @@ javascript 로딩순서를 daumeditor 먼저 로딩해주면 되는 것. T_T;
     <link href="./css/designTable.css" rel="stylesheet" type="text/css" /> 
     <script src="./lib/jquery/jquery.min.js"></script> 
     <script src="./lib/jquery-ui/jquery-ui.min.js"></script> 
-`
