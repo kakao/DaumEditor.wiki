@@ -1,7 +1,7 @@
 ## How to set up developement environment
 
 1. Pre-requisite
-    * Git Client
+    * Git Client (and git directory must be included in the $PATH variable)
     * Any kind of web server on your laptop (e.g. httpd)
 
 1. Checkout sources.
