@@ -13,6 +13,6 @@ What's Here:
 * [Configuration](http://uie.daum.net/openeditor/api/draft/index.html)
 * [Release Notes](http://uie.daum.net/openeditor/api/draft/changelog.html)
 * [[Contributor's Guide]]
-* [[Demo|http://uie.daum.net/openeditor/sample/7.2.0/editor.html]]
+* [[Demo|http://uie.daum.net/openeditor/sample/7.2.6/editor.html]]
 * [[FAQ]]
 * [[User's Tip]]
