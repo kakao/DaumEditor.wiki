@@ -15,7 +15,7 @@ What's Here:
 
 ## Demo
 
-[[http://uie.daum.net/openeditor/sample/lastest/editor.html]]
+* Default : [[http://uie.daum.net/openeditor/sample/latest/editor.html]]
+* Multi : [[http://uie.daum.net/openeditor/sample/lastest/editor_multi_sample.html]]
 
 ![Screenshot](http://cfile293.uf.daum.net/image/1921BA424ECC75CD02FD3D)
-
