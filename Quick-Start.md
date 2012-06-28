@@ -1,4 +1,3 @@
-
 _TODO DaumEditor 를 서비스에 설치하는 방법 설명_ 
 
 > [https://github.com/daumeditor/DaumEditor/blob/development/daumeditor/editor.html]
@@ -481,7 +480,7 @@ _TODO DaumEditor 를 서비스에 설치하는 방법 설명_
 
 1. ADD JAVASCRIPT
 ```html
-<script src="js/editor_loader.js?environment=development" type="text/javascript" charset="utf-8"></script>
+<script src="js/editor_loader.js" type="text/javascript" charset="utf-8"></script>
 ```
 
 1. INIT EDITOR
