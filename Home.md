@@ -1,6 +1,6 @@
 # Daum WYSIWYG Online Editor
 
-DaumEditor is a online open source WYSIWYG HTML Editor from [Daum Communications](http://info.daum.net/).
+DaumEditor is an online open source WYSIWYG HTML editor from [Daum Communications](http://info.daum.net/).
 
 What's Here:
 
