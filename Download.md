@@ -1,3 +1,3 @@
-You can find our stable releases on Google Code.
+You can find our stable releases.
 
-http://code.google.com/p/daumopeneditor/downloads/list
+https://github.com/daumcorp/DaumEditor/releases
