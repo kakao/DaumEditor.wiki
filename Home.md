@@ -4,7 +4,7 @@ DaumEditor is an online open source WYSIWYG HTML editor from [Daum Communication
 
 What's Here:
 
-* [[Download]]
+* [Download](https://github.com/daumcorp/DaumEditor/releases)
 * [[Quick Start]]
 * [Configuration](http://uie.daum.net/openeditor/api/draft/index.html)
 * [Release Notes](http://uie.daum.net/openeditor/api/draft/changelog.html)
