@@ -11,6 +11,7 @@ What's Here:
 * [[Contributor's Guide]]
 * [[FAQ]]
 * [[User's Tip]]
+* [API Document](http://uie.daum.net/openeditor/api/1.5/index.html)
 
 
 ## Demo
