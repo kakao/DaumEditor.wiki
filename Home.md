@@ -17,6 +17,6 @@ What's Here:
 ## Demo
 
 * Default : [[http://uie.daum.net/openeditor/sample/latest/editor.html]]
-* Multi : [[http://uie.daum.net/openeditor/sample/latest/editor_multi_sample.html]]
+* Multi : [[http://uie.daum.net/openeditor/sample/latest/editor_multi.html]]
 
 ![Screenshot](http://cfile293.uf.daum.net/image/1921BA424ECC75CD02FD3D)
